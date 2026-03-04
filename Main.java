@@ -3,7 +3,7 @@ public class Main{
         System.out.println("Hello World from " + name);
     }
     public static void main(String[] args) {
-        System.out.println("Hello World");
+        System.out.println("Hello World from main method");
         helloWorld("Raju");
     }
 }
